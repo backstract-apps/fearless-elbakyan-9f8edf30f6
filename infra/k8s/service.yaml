@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: fearless-elbakyan-9f8edf30f6-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: fearless-elbakyan-9f8edf30f6
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
